@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Character Counter Pro</title>
+<style>
+body{font-family:Arial;background:#f0f9ff;padding:25px}
+main{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea{width:100%;height:180px;padding:12px;box-sizing:border-box}
+.stats{background:#e0f2fe;padding:15px;margin:12px 0;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Character Counter Pro</h1>
+<textarea id="text" placeholder="Start typing your text..."></textarea>
+<div class="stats">
+<p id="characters">Characters: 0</p>
+<p id="noSpaces">Characters without spaces: 0</p>
+<p id="words">Words: 0</p>
+<p id="sentences">Sentences: 0</p>
+<p id="lines">Lines: 0</p>
+</div>
+<button id="clear">Clear Text</button>
+</main>
+<script>
+const text=document.getElementById("text");
+
+function update(){
+const value=text.value;
+const trimmed=value.trim();
+document.getElementById("characters").textContent=
+"Characters: "+value.length;
+document.getElementById("noSpaces").textContent=
+"Characters without spaces: "+value.replace(/\s/g,"").length;
+document.getElementById("words").textContent=
+"Words: "+(trimmed?trimmed.split(/\s+/).length:0);
+document.getElementById("sentences").textContent=
+"Sentences: "+(trimmed?trimmed.split(/[.!?]+/).filter(s=>s.trim()).length:0);
+document.getElementById("lines").textContent=
+"Lines: "+(value?value.split("\n").length:0);
+}
+text.addEventListener("input",update);
+document.getElementById("clear").onclick=()=>{
+text.value="";
+update();
+};
+update();
+</script>
+</main>
+</body>
+</html>
