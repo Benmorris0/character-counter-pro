@@ -1,1 +1,12 @@
-# character-counter-pro
+# Character Counter Pro
+
+A simple tool for counting text characters.
+
+## Features
+- Count characters
+- Count words
+- Count spaces
+- Display text statistics
+
+## Purpose
+To help users analyze text length.
