@@ -10,3 +10,5 @@ A simple tool for counting text characters.
 
 ## Purpose
 To help users analyze text length.
+## Usage
+Paste your text to check the total number of characters and words.
