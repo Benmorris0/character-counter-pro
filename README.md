@@ -12,3 +12,5 @@ A simple tool for counting text characters.
 To help users analyze text length.
 ## Usage
 Paste your text to check the total number of characters and words.
+## Example
+Count the characters in the word "Hello".
