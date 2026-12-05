@@ -14,3 +14,5 @@ To help users analyze text length.
 Paste your text to check the total number of characters and words.
 ## Example
 Count the characters in the word "Hello".
+## Project Goals
+Provide convenient tools for measuring text length.
