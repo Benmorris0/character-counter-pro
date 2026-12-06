@@ -16,3 +16,6 @@ Paste your text to check the total number of characters and words.
 Count the characters in the word "Hello".
 ## Project Goals
 Provide convenient tools for measuring text length.
+## Key Benefits
+- Quick text analysis
+- Convenient character counting
