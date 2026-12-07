@@ -19,3 +19,5 @@ Provide convenient tools for measuring text length.
 ## Key Benefits
 - Quick text analysis
 - Convenient character counting
+## Future Improvements
+- Add paragraph and sentence counting.
