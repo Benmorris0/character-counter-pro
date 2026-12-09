@@ -21,3 +21,5 @@ Provide convenient tools for measuring text length.
 - Convenient character counting
 ## Future Improvements
 - Add paragraph and sentence counting.
+## Usage Tips
+Check whether spaces are included in character counts.
