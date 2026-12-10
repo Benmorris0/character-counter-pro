@@ -23,3 +23,5 @@ Provide convenient tools for measuring text length.
 - Add paragraph and sentence counting.
 ## Usage Tips
 Check whether spaces are included in character counts.
+## Testing Checklist
+- [ ] Check character counts using short text samples.
